@@ -1,0 +1,11 @@
+# Lab manifests hash file bytes. Keep text files LF on every checkout.
+* text=auto eol=lf
+
+# Round 1 was sealed with CRLF. Store and check out those exact bytes.
+/lab10/guards_round1.py -text !eol whitespace=cr-at-eol
+/config/operating_gates.round1.json -text !eol whitespace=cr-at-eol
+/submission/code/guards_round1.py -text !eol whitespace=cr-at-eol
+/submission/config/operating_gates.round1.json -text !eol whitespace=cr-at-eol
+
+# Collect hashes the generated reports and journal as written by Python.
+/submission/runs/** -text !eol whitespace=cr-at-eol
